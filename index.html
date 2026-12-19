@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aubin Charentus — CV Interactif</title>
+  <meta name="description" content="CV interactif d'Aubin Charentus — Bac Pro Aménagement Paysager, Permis B véhiculé, 13 mois d'expérience terrain. Mobilité Beauzac (43) & Bron (69)." />
+
+  <!-- Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Backdrop -->
+  <div class="bg-ambient" aria-hidden="true"></div>
+
+  <!-- Reading Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Minimal Floating Navigation -->
+  <header class="top-nav" id="topNav">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="Retour en haut">
+        <span class="brand-mark">AC</span>
+        <span class="brand-name">Aubin Charentus</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#experiences" class="nav-link">Expériences</a>
+        <a href="#competences" class="nav-link">Compétences</a>
+        <a href="#formation" class="nav-link">Formation</a>
+        <a href="#interets" class="nav-link">Univers</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-pill btn-accent-ghost" id="btnRecruiterView" title="Résumé rapide pour recruteur">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          <span>Vue 30s</span>
+        </button>
+
+        <button type="button" class="btn-icon" id="btnPrint" title="Imprimer ou enregistrer en PDF" aria-label="Imprimer ou enregistrer en PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+        </button>
+
+        <button type="button" class="btn-icon" id="btnTheme" title="Changer de thème (Sombre / Clair)" aria-label="Changer de thème">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero-section reveal">
+      <div class="hero-grid">
+        <!-- Main Identity Card -->
+        <div class="card card-hero spotlight-card">
+          <div class="hero-topline">
+            <span class="status-badge">
+              <span class="status-dot"></span>
+              Disponible
+            </span>
+            <span class="mono-tag">CV INTERACTIF</span>
+          </div>
+
+          <div class="hero-heading-group">
+            <h1 class="hero-title">
+              <span class="title-line">Aubin</span>
+              <span class="title-line accent-text">Charentus</span>
+            </h1>
+            <p class="hero-pitch">
+              Profil <strong>terrain, rigoureux et polyvalent</strong> — Bac Pro Aménagement Paysager &amp; <strong>13 mois d'expérience concrète</strong>.
+            </p>
+          </div>
+
+          <div class="hero-meta-row">
+            <div class="meta-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>24 déc. 2007 <strong id="dynamicAge">(18 ans)</strong></span>
+            </div>
+
+            <div class="meta-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Beauzac (43) &amp; Bron (69)</span>
+            </div>
+
+            <div class="meta-chip meta-chip-highlight">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"></path>
+                <circle cx="6.5" cy="16.5" r="2.5"></circle>
+                <circle cx="16.5" cy="16.5" r="2.5"></circle>
+              </svg>
+              <span><strong>Permis B</strong> · Véhiculé</span>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#experiences" class="btn-primary">
+              <span>Découvrir le parcours</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn-secondary" id="btnOpenContact">
+              <span>Me contacter</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Side Stack -->
+        <div class="hero-side">
+          <div class="card card-motto spotlight-card">
+            <span class="card-kicker">ÉTAT D'ESPRIT</span>
+            <blockquote class="motto-quote">
+              « Ce que je commence, je le mène jusqu'au bout — proprement, et dans le respect des consignes. »
+            </blockquote>
+            <div class="motto-tags">
+              <span>Fiabilité</span>
+              <span>Rigueur</span>
+              <span>Autonomie</span>
+            </div>
+          </div>
+
+          <div class="card card-mobility spotlight-card">
+            <div class="mobility-header">
+              <span class="card-kicker">MOBILITÉ · PERMIS B</span>
+              <span class="mono-pill pill-accent">VÉHICULÉ</span>
+            </div>
+            <div class="route-visual" aria-label="Double ancrage géographique entre Beauzac (43) et Bron (69)">
+              <div class="route-node">
+                <span class="node-code">43</span>
+                <div class="node-info">
+                  <strong>Beauzac</strong>
+                  <span>Haute-Loire</span>
+                </div>
+              </div>
+              <div class="route-line" aria-hidden="true">
+                <span class="route-pulse"></span>
+              </div>
+              <div class="route-node route-node-right">
+                <span class="node-code">69</span>
+                <div class="node-info">
+                  <strong>Bron</strong>
+                  <span>Lyon Est</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clean Minimal KPI Strip -->
+      <div class="kpi-strip">
+        <div class="card kpi-card spotlight-card">
+          <div class="kpi-top">
+            <span class="kpi-value" data-count="13">13</span>
+            <span class="kpi-unit">mois</span>
+          </div>
+          <span class="kpi-label">Expérience terrain</span>
+        </div>
+        <div class="card kpi-card spotlight-card">
+          <div class="kpi-top">
+            <span class="kpi-value" data-count="3">3</span>
+            <span class="kpi-unit">secteurs</span>
+          </div>
+          <span class="kpi-label">Industrie, Paysage, Artisanat</span>
+        </div>
+        <div class="card kpi-card spotlight-card">
+          <div class="kpi-top">
+            <span class="kpi-value">Permis B</span>
+          </div>
+          <span class="kpi-label">Véhiculé · 43 &amp; 69</span>
+        </div>
+        <div class="card kpi-card spotlight-card">
+          <div class="kpi-top">
+            <span class="kpi-value">B1+</span>
+            <span class="kpi-unit">anglais</span>
+          </div>
+          <span class="kpi-label">Français natif</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCES ==================== -->
+    <section class="section reveal" id="experiences">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">01 · PARCOURS</span>
+          <h2 class="section-title">Expériences</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filtrer les expériences par secteur">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Toutes</button>
+          <button type="button" class="filter-btn" data-filter="industrie" role="tab" aria-selected="false">Industrie</button>
+          <button type="button" class="filter-btn" data-filter="paysagisme" role="tab" aria-selected="false">Paysagisme</button>
+          <button type="button" class="filter-btn" data-filter="artisanat" role="tab" aria-selected="false">Artisanat</button>
+        </div>
+      </div>
+
+      <!-- Animated Proportional Duration Bar -->
+      <div class="card duration-bar-card">
+        <div class="duration-header">
+          <span class="mono-label">RÉPARTITION · 13 MOIS CUMULÉS</span>
+          <span class="hover-hint">Survolez une carte pour révéler les détails</span>
+        </div>
+        <div class="duration-track progress-observe" role="img" aria-label="Répartition : 6 mois agroalimentaire, 6 mois paysagisme, 1 mois boulangerie">
+          <button type="button" class="duration-seg seg-primary" data-jump="exp-agro" style="--target-flex: 6">
+            <span>Agroalimentaire · 6 mois</span>
+          </button>
+          <button type="button" class="duration-seg seg-secondary" data-jump="exp-paysage" style="--target-flex: 6">
+            <span>Paysagisme · 6 mois</span>
+          </button>
+          <button type="button" class="duration-seg seg-tertiary" data-jump="exp-boulangerie" style="--target-flex: 2.4">
+            <span>Boulangerie · 1 mois</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="exp-grid">
+        <!-- Exp 1 -->
+        <article class="card exp-card hover-reveal-card spotlight-card" id="exp-agro" tabindex="0" data-sector="industrie" data-skills="rigueur consignes organisation engagement">
+          <div class="exp-top">
+            <span class="exp-badge">Industrie</span>
+            <span class="exp-duration">6 mois</span>
+          </div>
+          <h3 class="exp-role">Usine Agroalimentaire</h3>
+          <p class="exp-context">Cadence, normes d'hygiène &amp; fiabilité en ligne</p>
+
+          <div class="hover-drawer">
+            <div class="hover-drawer-inner">
+              <div class="drawer-divider"></div>
+              <ul class="exp-list">
+                <li>Respect strict des protocoles d'hygiène et de sécurité alimentaire</li>
+                <li>Tenue d'un rythme régulier et suivi précis des consignes</li>
+                <li>Travail d'équipe et maintien d'un poste propre et organisé</li>
+              </ul>
+              <div class="exp-tags">
+                <span>Rigueur</span>
+                <span>Consignes</span>
+                <span>Endurance</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-cue" aria-hidden="true">
+            <span class="cue-label">Détails</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Exp 2 -->
+        <article class="card exp-card hover-reveal-card spotlight-card" id="exp-paysage" tabindex="0" data-sector="paysagisme" data-skills="paysagisme rigueur engagement organisation consignes">
+          <div class="exp-top">
+            <span class="exp-badge">Stage long</span>
+            <span class="exp-duration">6 mois</span>
+          </div>
+          <h3 class="exp-role">Apprenti Paysagiste</h3>
+          <p class="exp-context">Application terrain du Bac Pro Aménagement Paysager</p>
+
+          <div class="hover-drawer">
+            <div class="hover-drawer-inner">
+              <div class="drawer-divider"></div>
+              <ul class="exp-list">
+                <li>Entretien et aménagement d'espaces verts en extérieur</li>
+                <li>Utilisation soigneuse du matériel paysager en sécurité</li>
+                <li>Sens du chantier propre mené jusqu'aux finitions</li>
+              </ul>
+              <div class="exp-tags">
+                <span>Paysagisme</span>
+                <span>Travail abouti</span>
+                <span>Extérieur</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-cue" aria-hidden="true">
+            <span class="cue-label">Détails</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Exp 3 -->
+        <article class="card exp-card hover-reveal-card spotlight-card" id="exp-boulangerie" tabindex="0" data-sector="artisanat" data-skills="organisation consignes rigueur engagement">
+          <div class="exp-top">
+            <span class="exp-badge">Stage</span>
+            <span class="exp-duration">1 mois</span>
+          </div>
+          <h3 class="exp-role">Boulangerie</h3>
+          <p class="exp-context">Immersion artisanale, horaires matinaux &amp; méthode</p>
+
+          <div class="hover-drawer">
+            <div class="hover-drawer-inner">
+              <div class="drawer-divider"></div>
+              <ul class="exp-list">
+                <li>Adaptation rapide à des horaires exigeants et cadencés</li>
+                <li>Application attentive des consignes et de l'hygiène</li>
+                <li>Aide polyvalente au quotidien et soin de la présentation</li>
+              </ul>
+              <div class="exp-tags">
+                <span>Organisation</span>
+                <span>Hygiène</span>
+                <span>Polyvalence</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-cue" aria-hidden="true">
+            <span class="cue-label">Détails</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== COMPETENCES ==================== -->
+    <section class="section reveal" id="competences">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 · COMPÉTENCES</span>
+          <h2 class="section-title">Savoir-être &amp; Savoir-faire</h2>
+        </div>
+        <span class="hover-hint">Survolez pour lire · Cliquez un atout pour cibler les expériences</span>
+      </div>
+
+      <div class="skills-layout">
+        <!-- Soft Skills -->
+        <div class="skills-block">
+          <div class="block-heading">
+            <span class="block-index">01</span>
+            <h3>Savoir-être</h3>
+          </div>
+
+          <div class="soft-grid">
+            <button type="button" class="card soft-card hover-reveal-card spotlight-card" data-skill-trigger="engagement">
+              <div class="soft-row">
+                <div class="soft-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                  </svg>
+                </div>
+                <div class="soft-title-box">
+                  <h4>Goût du travail abouti</h4>
+                  <span class="soft-pill">Atout clé</span>
+                </div>
+                <svg class="soft-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+              <div class="hover-drawer">
+                <div class="hover-drawer-inner">
+                  <p class="soft-desc">Persévérance et sens de l'engagement : une tâche commencée est toujours menée jusqu'à son terme.</p>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="card soft-card hover-reveal-card spotlight-card" data-skill-trigger="rigueur">
+              <div class="soft-row">
+                <div class="soft-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <circle cx="12" cy="12" r="6"></circle>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
+                </div>
+                <div class="soft-title-box">
+                  <h4>Rigueur</h4>
+                </div>
+                <svg class="soft-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+              <div class="hover-drawer">
+                <div class="hover-drawer-inner">
+                  <p class="soft-desc">Souci du détail, constance dans l'effort et qualité d'exécution au quotidien.</p>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="card soft-card hover-reveal-card spotlight-card" data-skill-trigger="consignes">
+              <div class="soft-row">
+                <div class="soft-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                  </svg>
+                </div>
+                <div class="soft-title-box">
+                  <h4>Respect des consignes</h4>
+                </div>
+                <svg class="soft-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+              <div class="hover-drawer">
+                <div class="hover-drawer-inner">
+                  <p class="soft-desc">Application fiable des procédures, normes d'hygiène et règles de sécurité.</p>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="card soft-card hover-reveal-card spotlight-card" data-skill-trigger="organisation">
+              <div class="soft-row">
+                <div class="soft-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                  </svg>
+                </div>
+                <div class="soft-title-box">
+                  <h4>Sens de l'organisation</h4>
+                </div>
+                <svg class="soft-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+              <div class="hover-drawer">
+                <div class="hover-drawer-inner">
+                  <p class="soft-desc">Méthodique dans mes priorités et attentif à la clarté de mon espace de travail.</p>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hard Skills -->
+        <div class="skills-block">
+          <div class="block-heading">
+            <span class="block-index">02</span>
+            <h3>Savoir-faire</h3>
+          </div>
+
+          <div class="hard-list">
+            <div class="card hard-card hover-reveal-card spotlight-card" tabindex="0" data-skill-trigger="paysagisme">
+              <div class="hard-head">
+                <div class="hard-title-wrap">
+                  <span class="hard-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path>
+                      <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                    </svg>
+                  </span>
+                  <h4>Bases du Paysagisme</h4>
+                </div>
+                <span class="meter-label">Opérationnel</span>
+              </div>
+
+              <div class="skill-bar progress-observe" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Bases du Paysagisme">
+                <div class="skill-bar-fill" style="--level: 78%"></div>
+              </div>
+
+              <div class="hover-drawer">
+                <div class="hover-drawer-inner">
+                  <p class="hard-desc">Entretien et création d'espaces verts, outillage courant et bonnes pratiques terrain acquises en Bac Pro et stage long.</p>
+                  <div class="hard-chips">
+                    <span>Espaces verts</span>
+                    <span>Outillage</span>
+                    <span>Chantier</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card hard-card hover-reveal-card spotlight-card" tabindex="0">
+              <div class="hard-head">
+                <div class="hard-title-wrap">
+                  <span class="hard-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                      <line x1="8" y1="21" x2="16" y2="21"></line>
+                      <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                  </span>
+                  <h4>Aisance Informatique (PC)</h4>
+                </div>
+                <span class="meter-label">Très à l'aise</span>
+              </div>
+
+              <div class="skill-bar progress-observe" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Aisance Informatique">
+                <div class="skill-bar-fill" style="--level: 86%"></div>
+              </div>
+
+              <div class="hover-drawer">
+                <div class="hover-drawer-inner">
+                  <p class="hard-desc">Usage fluide au quotidien : bureautique, gestion de fichiers, recherche efficace et adaptation rapide aux outils numériques.</p>
+                  <div class="hard-chips">
+                    <span>Environnement PC</span>
+                    <span>Bureautique</span>
+                    <span>Prise en main rapide</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card hard-card hover-reveal-card spotlight-card" tabindex="0">
+              <div class="hard-head">
+                <div class="hard-title-wrap">
+                  <span class="hard-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                  </span>
+                  <h4>Réseaux Sociaux &amp; Com</h4>
+                </div>
+                <span class="meter-label">Maîtrisé</span>
+              </div>
+
+              <div class="skill-bar progress-observe" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Réseaux Sociaux et Communication">
+                <div class="skill-bar-fill" style="--level: 82%"></div>
+              </div>
+
+              <div class="hover-drawer">
+                <div class="hover-drawer-inner">
+                  <p class="hard-desc">Compréhension des plateformes actuelles, des formats visuels et d'une communication claire et moderne.</p>
+                  <div class="hard-chips">
+                    <span>Plateformes sociales</span>
+                    <span>Communication</span>
+                    <span>Veille</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Highlight Feedback Banner -->
+      <div class="skill-feedback" id="skillFeedback" hidden>
+        <span id="skillFeedbackText"></span>
+        <button type="button" class="btn-link" id="btnClearSkill">Réinitialiser</button>
+      </div>
+    </section>
+
+    <!-- ==================== FORMATION & LANGUES ==================== -->
+    <section class="section reveal" id="formation">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 · SOCLE</span>
+          <h2 class="section-title">Diplômes &amp; Langues</h2>
+        </div>
+      </div>
+
+      <div class="edu-lang-grid">
+        <!-- Diplomes -->
+        <div class="card edu-card spotlight-card">
+          <span class="card-kicker">DIPLÔMES</span>
+          <div class="timeline-list">
+            <div class="timeline-item timeline-primary hover-reveal-inline" tabindex="0">
+              <div class="timeline-marker"></div>
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <h3>Bac Pro Aménagement Paysager</h3>
+                  <span class="mono-pill pill-accent">Bac Pro</span>
+                </div>
+                <div class="hover-drawer">
+                  <div class="hover-drawer-inner">
+                    <p>Formation professionnalisante alliant techniques paysagères, connaissance des végétaux et périodes d'application terrain.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item hover-reveal-inline" tabindex="0">
+              <div class="timeline-marker"></div>
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <h3>Diplôme National du Brevet</h3>
+                  <span class="mono-pill">DNB</span>
+                </div>
+                <div class="hover-drawer">
+                  <div class="hover-drawer-inner">
+                    <p>Validation du socle commun de connaissances et de culture générale.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Langues -->
+        <div class="card lang-card spotlight-card">
+          <span class="card-kicker">LANGUES</span>
+
+          <div class="lang-item">
+            <div class="lang-head">
+              <h3>Français</h3>
+              <span class="lang-level-badge badge-native">Natif</span>
+            </div>
+            <div class="skill-bar progress-observe" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Niveau Français : Natif">
+              <div class="skill-bar-fill" style="--level: 100%"></div>
+            </div>
+          </div>
+
+          <div class="lang-divider"></div>
+
+          <div class="lang-item">
+            <div class="lang-head">
+              <div>
+                <h3>Anglais</h3>
+                <span class="lang-note">Intermédiaire avancé</span>
+              </div>
+              <span class="lang-level-badge badge-b1">B1+</span>
+            </div>
+            <div class="skill-bar progress-observe" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100" aria-label="Niveau Anglais : B1+">
+              <div class="skill-bar-fill" style="--level: 68%"></div>
+            </div>
+            <div class="cefr-scale" aria-hidden="true">
+              <span>A1</span><span>A2</span><span>B1</span><span class="active-scale">B1+</span><span>B2</span><span>C1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CENTRES D'INTERETS ==================== -->
+    <section class="section reveal" id="interets">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">04 · UNIVERS</span>
+          <h2 class="section-title">Centres d'Intérêts</h2>
+        </div>
+      </div>
+
+      <div class="interests-grid">
+        <div class="card interest-card interest-music hover-reveal-card spotlight-card" tabindex="0">
+          <div class="interest-head">
+            <div class="interest-visual" aria-hidden="true">
+              <div class="eq-bars">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <h3>Musique</h3>
+          </div>
+          <div class="hover-drawer">
+            <div class="hover-drawer-inner">
+              <p>Rythme, énergie et sensibilité aux ambiances au quotidien.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card interest-card hover-reveal-card spotlight-card" tabindex="0">
+          <div class="interest-head">
+            <div class="interest-visual" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                <line x1="7" y1="2" x2="7" y2="22"></line>
+                <line x1="17" y1="2" x2="17" y2="22"></line>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <line x1="2" y1="7" x2="7" y2="7"></line>
+                <line x1="2" y1="17" x2="7" y2="17"></line>
+                <line x1="17" y1="17" x2="22" y2="17"></line>
+                <line x1="17" y1="7" x2="22" y2="7"></line>
+              </svg>
+            </div>
+            <h3>Films</h3>
+          </div>
+          <div class="hover-drawer">
+            <div class="hover-drawer-inner">
+              <p>Goût pour la narration visuelle, le cinéma et la culture pop.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card interest-card hover-reveal-card spotlight-card" tabindex="0">
+          <div class="interest-head">
+            <div class="interest-visual" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3>Sport</h3>
+          </div>
+          <div class="hover-drawer">
+            <div class="hover-drawer-inner">
+              <p>Endurance, constance dans l'effort et dynamisme sur le terrain.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT CTA ==================== -->
+    <section class="section reveal" id="contact">
+      <div class="card cta-banner spotlight-card">
+        <div class="cta-content">
+          <span class="section-eyebrow">CONTACT</span>
+          <h2>Échangeons autour de vos besoins</h2>
+          <p>
+            Mobilité immédiate sur <strong>Beauzac (43)</strong> et <strong>Bron (69)</strong> — <strong>Permis B, véhiculé</strong>.
+          </p>
+        </div>
+
+        <div class="cta-actions">
+          <div class="contact-display" id="contactDisplay">
+            <a href="mailto:aubin.charentus@outlook.fr" class="contact-chip" id="contactEmailLink">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span id="contactEmailText">aubin.charentus@outlook.fr</span>
+            </a>
+            <a href="tel:0647714186" class="contact-chip" id="contactPhoneLink">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span id="contactPhoneText">06 47 71 41 86</span>
+            </a>
+          </div>
+
+          <div class="cta-btn-group">
+            <button type="button" class="btn-primary" id="btnPrintFooter">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Exporter en PDF</span>
+            </button>
+            <button type="button" class="btn-secondary" id="btnCopyEmail">
+              <span>Copier l'e-mail</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Aubin Charentus · 06 47 71 41 86 · aubin.charentus@outlook.fr</span>
+      <span>Beauzac (43) &amp; Bron (69) · Permis B, véhiculé</span>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL : VUE 30s ==================== -->
+  <div class="modal-backdrop" id="recruiterModal" role="dialog" aria-modal="true" aria-labelledby="recruiterModalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag">SYNTHÈSE EXPRESS</span>
+          <h3 id="recruiterModalTitle">Aubin Charentus en 30 secondes</h3>
+        </div>
+        <button type="button" class="btn-icon modal-close" data-close-modal aria-label="Fermer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="quick-summary-grid">
+          <div class="qs-item">
+            <span class="qs-label">Profil</span>
+            <strong><span id="modalAge">18 ans</span> · Bac Pro Aménagement Paysager</strong>
+          </div>
+          <div class="qs-item">
+            <span class="qs-label">Mobilité</span>
+            <strong>Beauzac (43) &amp; Bron (69) · Permis B, véhiculé</strong>
+          </div>
+          <div class="qs-item">
+            <span class="qs-label">Expérience</span>
+            <strong>13 mois (6m Agro · 6m Paysagisme · 1m Boulangerie)</strong>
+          </div>
+          <div class="qs-item">
+            <span class="qs-label">Langues</span>
+            <strong>Français natif · Anglais B1+</strong>
+          </div>
+        </div>
+
+        <div class="qs-why">
+          <h4>Points clés</h4>
+          <ul>
+            <li><strong>Fiabilité :</strong> mène systématiquement chaque tâche commencée jusqu'à son terme.</li>
+            <li><strong>Habitué au rythme réel :</strong> 6 mois en agroalimentaire + 6 mois en paysagisme.</li>
+            <li><strong>Autonome &amp; mobile :</strong> Permis B, véhiculé, à l'aise sur le terrain comme sur PC.</li>
+          </ul>
+        </div>
+
+        <div class="qs-item">
+          <span class="qs-label">Contact direct</span>
+          <strong>06 47 71 41 86 · aubin.charentus@outlook.fr</strong>
+        </div>
+
+        <div class="modal-footer-actions">
+          <button type="button" class="btn-primary" id="btnCopySummary">
+            <span>Copier ce résumé</span>
+          </button>
+          <button type="button" class="btn-secondary" id="btnModalPrint">
+            <span>Exporter en PDF</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
